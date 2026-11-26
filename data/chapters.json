@@ -1,0 +1,54 @@
+[
+  {
+    "id": "r1-u1",
+    "version": "r1",
+    "chapter": "u1",
+    "materials": [
+      "m11",
+      "m12"
+    ]
+  },
+  {
+    "id": "r1-u2",
+    "version": "r1",
+    "chapter": "u2",
+    "materials": [
+      "m11",
+      "m13"
+    ]
+  },
+  {
+    "id": "r1-u3",
+    "version": "r1",
+    "chapter": "u3",
+    "materials": [
+      "m14"
+    ]
+  },
+  {
+    "id": "r2-u1",
+    "version": "r2",
+    "chapter": "u1",
+    "materials": [
+      "m21",
+      "m12"
+    ]
+  },
+  {
+    "id": "r2-u2",
+    "version": "r2",
+    "chapter": "u2",
+    "materials": [
+      "m21",
+      "m13"
+    ]
+  },
+  {
+    "id": "r2-u3",
+    "version": "r2",
+    "chapter": "u3",
+    "materials": [
+      "m14"
+    ]
+  }
+]

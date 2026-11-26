@@ -1,0 +1,45 @@
+[
+  {
+    "id": "r01",
+    "school": "s01",
+    "version": "r1",
+    "chapters": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "modes": [
+      "epub"
+    ],
+    "mix_ok": true,
+    "need_by": "2026-12-03"
+  },
+  {
+    "id": "r02",
+    "school": "s02",
+    "version": "r1",
+    "chapters": [
+      "u1",
+      "u2"
+    ],
+    "modes": [
+      "epub"
+    ],
+    "mix_ok": false,
+    "need_by": "2026-12-04"
+  },
+  {
+    "id": "r03",
+    "school": "s03",
+    "version": "r2",
+    "chapters": [
+      "u2",
+      "u3"
+    ],
+    "modes": [
+      "brf"
+    ],
+    "mix_ok": false,
+    "need_by": "2026-12-05"
+  }
+]

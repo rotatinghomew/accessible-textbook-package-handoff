@@ -1,0 +1,53 @@
+[
+  {
+    "id": "pack-01",
+    "vendor": "vendor-a",
+    "chapter": "u2",
+    "material_digests": [
+      "diagram-a",
+      "text-u2"
+    ],
+    "mode": "epub",
+    "arrived": "2026-12-02",
+    "manifest": "nav-v1",
+    "locator": "artifact://vendor-a/a-63"
+  },
+  {
+    "id": "pack-02",
+    "vendor": "vendor-c",
+    "chapter": "u2",
+    "material_digests": [
+      "diagram-b",
+      "text-u2"
+    ],
+    "mode": "epub",
+    "arrived": "2026-12-02",
+    "manifest": "nav-v2",
+    "locator": "artifact://vendor-c/c-05"
+  },
+  {
+    "id": "pack-03",
+    "vendor": "vendor-b",
+    "chapter": "u1",
+    "material_digests": [
+      "diagram-b",
+      "text-u1"
+    ],
+    "mode": "mp3",
+    "arrived": "2026-12-02",
+    "manifest": "audio-index",
+    "locator": "artifact://vendor-b/b-17"
+  },
+  {
+    "id": "pack-04",
+    "vendor": "vendor-a",
+    "chapter": "u3",
+    "material_digests": [
+      "text-u3"
+    ],
+    "mode": "epub",
+    "arrived": "2026-12-01",
+    "manifest": "nav-v1",
+    "locator": "artifact://vendor-a/a-52"
+  }
+]

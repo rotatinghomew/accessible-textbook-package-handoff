@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m11",
+    "release": "r1",
+    "digest": "diagram-a",
+    "name": "主电路位置说明"
+  },
+  {
+    "id": "m21",
+    "release": "r2",
+    "digest": "diagram-b",
+    "name": "主电路位置说明修订"
+  },
+  {
+    "id": "m12",
+    "release": "r1",
+    "digest": "text-u1",
+    "name": "第一章正文"
+  },
+  {
+    "id": "m13",
+    "release": "r1",
+    "digest": "text-u2",
+    "name": "第二章正文"
+  },
+  {
+    "id": "m14",
+    "release": "r1",
+    "digest": "text-u3",
+    "name": "第三章正文"
+  }
+]

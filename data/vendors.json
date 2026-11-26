@@ -1,0 +1,25 @@
+[
+  {
+    "id": "vendor-a",
+    "modes": [
+      "brf",
+      "epub"
+    ],
+    "max_active": 2
+  },
+  {
+    "id": "vendor-b",
+    "modes": [
+      "mp3",
+      "brf"
+    ],
+    "max_active": 2
+  },
+  {
+    "id": "vendor-c",
+    "modes": [
+      "epub"
+    ],
+    "max_active": 1
+  }
+]

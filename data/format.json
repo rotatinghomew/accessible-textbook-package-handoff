@@ -1,0 +1,69 @@
+{
+  "documents": {
+    "materials": [
+      "id",
+      "release",
+      "digest",
+      "name"
+    ],
+    "chapters": [
+      "id",
+      "version",
+      "chapter",
+      "materials"
+    ],
+    "vendors": [
+      "id",
+      "modes",
+      "max_active"
+    ],
+    "modes": [
+      "id",
+      "description",
+      "mix_cover",
+      "temporary_for"
+    ],
+    "intake": [
+      "id",
+      "school",
+      "version",
+      "chapters",
+      "modes",
+      "mix_ok",
+      "need_by"
+    ],
+    "deliverables": [
+      "id",
+      "vendor",
+      "chapter",
+      "material_digests",
+      "mode",
+      "arrived",
+      "manifest",
+      "locator"
+    ]
+  },
+  "references": [
+    [
+      "chapters",
+      "materials",
+      "materials"
+    ],
+    [
+      "deliverables",
+      "vendor",
+      "vendors"
+    ],
+    [
+      "deliverables",
+      "mode",
+      "modes"
+    ],
+    [
+      "intake",
+      "modes",
+      "modes"
+    ]
+  ],
+  "scoped_ids": {}
+}

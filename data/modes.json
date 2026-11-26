@@ -1,0 +1,22 @@
+[
+  {
+    "id": "brf",
+    "description": "盲文电子文档",
+    "mix_cover": "touch",
+    "temporary_for": []
+  },
+  {
+    "id": "epub",
+    "description": "支持导航和读屏的电子书",
+    "mix_cover": "speech",
+    "temporary_for": []
+  },
+  {
+    "id": "mp3",
+    "description": "有声章节及配套目录",
+    "mix_cover": "speech",
+    "temporary_for": [
+      "epub"
+    ]
+  }
+]
