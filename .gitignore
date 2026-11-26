@@ -9,4 +9,6 @@ build/
 coverage/
 __pycache__/
 *.py[cod]
+*.sqlite3
+*.db
 .DS_Store

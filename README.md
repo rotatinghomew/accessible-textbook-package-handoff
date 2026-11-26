@@ -15,3 +15,32 @@ chapters 以材料对象号表达具体版本的章节，材料 digest 代表制
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+启动交接后端：
+
+```bash
+python3 -m handoff.server --db handoff.sqlite3 --seed-data data --port 8000
+```
+
+服务提供学校看板、制作方看板、核验队列，以及申请、临时读法确认、委托领取/到期/取消/换派、
+外部回执、独立核验、成组领取、正式版补齐和实际交付范围纠正等 JSON 接口。完整路径与示例见
+[`docs/api.md`](docs/api.md)。
+
+也可以不启动 HTTP 服务，直接调用领域服务：
+
+```python
+from handoff import HandoffService
+
+svc = HandoffService(":memory:", data_dir="data")
+print(svc.school_board("s01"))
+print(svc.vendor_board("vendor-a"))
+print(svc.verifier_queue())
+```
+
+核心不变量包括：
+
+- 成组领取要求同一读法下全部章节齐备，且组合读法的 `mix_cover` 相同并满足学校许可/单次确认；
+- 新组按编辑确认的当期书版摘要选材；共用素材变更后，旧成果即使曾通过格式核验也不能补入新组；
+- 晚到或被换派委托的真实回执会保留，但不能自动交付；接管后采用原产出需要核验员载明理由；
+- 同一学校申请的同一章和实际读法最多有一个占用中的验收位，同一合格成果可被多校引用；
+- 纠正只指向某次实际交付并只替换该校验收位，原交付套仍可追溯，其他学校的确认范围不受影响。
